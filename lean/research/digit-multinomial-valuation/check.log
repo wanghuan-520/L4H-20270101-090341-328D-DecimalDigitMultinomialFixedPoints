@@ -1,0 +1,2 @@
+11134 exact histogram examples; 2819 have v2<=v5. All inequalities passed.
+At S=639: at least 1123 digits, 879 zeros, 721 internal zeros, 31 trailing zeros.
